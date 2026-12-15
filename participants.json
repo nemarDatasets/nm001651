@@ -1,0 +1,29 @@
+{
+  "site": {
+    "Description": "Acquisition site",
+    "Levels": {
+      "madrid": "UDIT, Madrid",
+      "puebla": "Tecnologico de Monterrey, Campus Puebla"
+    }
+  },
+  "age": {
+    "Description": "Age",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Sex",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "eeg_device": {
+    "Description": "EEG acquisition device reported upstream"
+  },
+  "emg_device": {
+    "Description": "sEMG acquisition device reported upstream"
+  },
+  "participant_id": {
+    "Description": "Site-prefixed BIDS participant label; Madrid and Puebla source participant numbers are separate cohorts."
+  }
+}

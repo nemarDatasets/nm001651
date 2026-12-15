@@ -1,0 +1,21 @@
+{
+  "TaskName": "Video-guided hand gestures",
+  "Manufacturer": "OpenBCI",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 250.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 104.996,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 8,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Neutral, Ask, and Take gestures cued by the upstream video; samplewise labels are preserved as events.",
+  "ManufacturersModelName": "Ultracortex Mark IV",
+  "HardwareFilters": "n/a"
+}

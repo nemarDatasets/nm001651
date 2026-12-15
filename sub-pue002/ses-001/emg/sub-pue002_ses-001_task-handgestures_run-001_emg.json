@@ -1,0 +1,26 @@
+{
+  "TaskName": "Video-guided hand gestures",
+  "Manufacturer": "Mindrove",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 500,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 104.998,
+  "RecordingType": "continuous",
+  "EMGReference": "n/a",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Per-participant muscle placement is documented in the pinned source participants_info.csv; no participant-level crosswalk is included here.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 8,
+  "MiscChannelCount": 6,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Neutral, Ask, and Take gestures cued by the upstream video; samplewise labels are preserved as events.",
+  "ManufacturersModelName": "ARB.210901",
+  "HardwareFilters": {
+    "Mindrove application built-in notch filter": {
+      "Frequency": "n/a (not stated upstream)"
+    }
+  }
+}

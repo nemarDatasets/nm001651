@@ -1,0 +1,5 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+TP9	EEG	uV	n/a	n/a	Raw dry-electrode EEG channel; channel label is documented by the pinned source record.	256.0	good	n/a
+AF7	EEG	uV	n/a	n/a	Raw dry-electrode EEG channel; channel label is documented by the pinned source record.	256.0	good	n/a
+AF8	EEG	uV	n/a	n/a	Raw dry-electrode EEG channel; channel label is documented by the pinned source record.	256.0	good	n/a
+TP10	EEG	uV	n/a	n/a	Raw dry-electrode EEG channel; channel label is documented by the pinned source record.	256.0	good	n/a

@@ -1,0 +1,9 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+Fz	EEG	uV	n/a	n/a	Raw dry-electrode EEG channel; channel label is documented by the pinned source record.	250.0	good	n/a
+FC1	EEG	uV	n/a	n/a	Raw dry-electrode EEG channel; channel label is documented by the pinned source record.	250.0	good	n/a
+FC2	EEG	uV	n/a	n/a	Raw dry-electrode EEG channel; channel label is documented by the pinned source record.	250.0	good	n/a
+Cz	EEG	uV	n/a	n/a	Raw dry-electrode EEG channel; channel label is documented by the pinned source record.	250.0	good	n/a
+C3	EEG	uV	n/a	n/a	Raw dry-electrode EEG channel; channel label is documented by the pinned source record.	250.0	good	n/a
+C4	EEG	uV	n/a	n/a	Raw dry-electrode EEG channel; channel label is documented by the pinned source record.	250.0	good	n/a
+CP1	EEG	uV	n/a	n/a	Raw dry-electrode EEG channel; channel label is documented by the pinned source record.	250.0	good	n/a
+CP2	EEG	uV	n/a	n/a	Raw dry-electrode EEG channel; channel label is documented by the pinned source record.	250.0	good	n/a

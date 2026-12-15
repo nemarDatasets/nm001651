@@ -1,0 +1,26 @@
+{
+  "onset": {
+    "Description": "Start of a contiguous upstream samplewise label segment",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the contiguous label segment",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Gesture label",
+    "Levels": {
+      "neutral": "Neutral posture or black-screen return period",
+      "ask": "Ask gesture",
+      "take": "Take gesture"
+    }
+  },
+  "upstream_label": {
+    "Description": "Original integer samplewise label",
+    "Levels": {
+      "1": "Neutral",
+      "2": "Ask",
+      "3": "Take"
+    }
+  }
+}

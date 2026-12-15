@@ -1,0 +1,33 @@
+{
+  "Name": "Video-Guided Hand Gesture Dataset with Simultaneous sEMG and EEG from Consumer-Grade Dry-Electrode Wearables (61 Participants, Two Sites)",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Elsa Concha-Perez",
+    "Hugo G. Gonzalez-Hernandez",
+    "Jorge Antonio Reyes-Avendaño",
+    "Maricruz Concha-Pérez"
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the Research Ethics Committee (CIEI) of Tecnológico de Monterrey, protocol P-EIC-202410-003, and the the UDIT Research Ethics Committee, protocol DC-EMG-EEG-86535. All participants gave informed consent."
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.24046852",
+      "URL": "https://zenodo.org/records/24046852"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3390/bioengineering13091019"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/",
+      "Description": "Converted the raw samplewise CSV signals to BDF without resampling and converted documented microvolt EEG and EMG values to volts for BIDS storage."
+    }
+  ]
+}

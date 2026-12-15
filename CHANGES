@@ -1,0 +1,2 @@
+1.0.0 2026-12-15
+  - Initial raw BIDS conversion of all 61 participants, 61 EEG recordings, 61 simultaneous sEMG/accelerometry/gyroscope recordings, and documented samplewise gesture labels from Zenodo record 24046852.

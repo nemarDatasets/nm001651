@@ -1,0 +1,15 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+EMG1	EMG	uV	n/a	n/a	Raw surface EMG channel; per-participant muscle placement is documented only in the pinned source table.	500.0	good	n/a
+EMG2	EMG	uV	n/a	n/a	Raw surface EMG channel; per-participant muscle placement is documented only in the pinned source table.	500.0	good	n/a
+EMG3	EMG	uV	n/a	n/a	Raw surface EMG channel; per-participant muscle placement is documented only in the pinned source table.	500.0	good	n/a
+EMG4	EMG	uV	n/a	n/a	Raw surface EMG channel; per-participant muscle placement is documented only in the pinned source table.	500.0	good	n/a
+EMG5	EMG	uV	n/a	n/a	Raw surface EMG channel; per-participant muscle placement is documented only in the pinned source table.	500.0	good	n/a
+EMG6	EMG	uV	n/a	n/a	Raw surface EMG channel; per-participant muscle placement is documented only in the pinned source table.	500.0	good	n/a
+EMG7	EMG	uV	n/a	n/a	Raw surface EMG channel; per-participant muscle placement is documented only in the pinned source table.	500.0	good	n/a
+EMG8	EMG	uV	n/a	n/a	Raw surface EMG channel; per-participant muscle placement is documented only in the pinned source table.	500.0	good	n/a
+AccX	MISC	g	n/a	n/a	Mindrove armband accelerometer axis in g, as documented upstream.	500.0	good	n/a
+AccY	MISC	g	n/a	n/a	Mindrove armband accelerometer axis in g, as documented upstream.	500.0	good	n/a
+AccZ	MISC	g	n/a	n/a	Mindrove armband accelerometer axis in g, as documented upstream.	500.0	good	n/a
+GyroX	MISC	deg/s	n/a	n/a	Mindrove armband gyroscope axis in degrees per second, as documented upstream.	500.0	good	n/a
+GyroY	MISC	deg/s	n/a	n/a	Mindrove armband gyroscope axis in degrees per second, as documented upstream.	500.0	good	n/a
+GyroZ	MISC	deg/s	n/a	n/a	Mindrove armband gyroscope axis in degrees per second, as documented upstream.	500.0	good	n/a
