@@ -29,5 +29,6 @@
       "CodeURL": "https://mne.tools/mne-bids/",
       "Description": "Converted the raw samplewise CSV signals to BDF without resampling and converted documented microvolt EEG and EMG values to volts for BIDS storage."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001651"
 }
