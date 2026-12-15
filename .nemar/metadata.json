@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Video-Guided Hand Gesture Dataset with Simultaneous sEMG and EEG from Consumer-Grade Dry-Electrode Wearables (61 Participants, Two Sites)",
+  "description": "Simultaneous surface electromyography (sEMG) and EEG recordings from 61 participants at two sites (UDIT in Madrid and Tecnológico de Monterrey in Puebla) performing a video-guided hand gesture task. EEG was recorded with consumer-grade dry-electrode wearables (Ultracortex Mark IV and Muse 2), and sEMG, accelerometry and gyroscope data with a Mindrove armband. Samplewise gesture labels (neutral, ask, take) are provided as BIDS events.",
+  "methods_description": "Madrid participants were recorded with an 8-channel Ultracortex Mark IV EEG at 250 Hz, and Puebla participants with a 4-channel Muse 2 EEG at 256 Hz. At both sites, a Mindrove ARB.210901 recorded 8 sEMG channels plus 3-axis accelerometer and 3-axis gyroscope at 500 Hz. Participants followed a video-guided protocol with Neutral, Ask and Take gesture labels. The source CSV signals were converted to BDF without resampling, with microvolt values scaled to volts.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Elsa Concha-Perez": {
       "orcid": "0000-0002-9712-7192",
@@ -41,6 +46,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "hand gestures"
+    },
+    {
+      "term": "dry electrodes"
+    },
+    {
+      "term": "wearable devices"
+    },
+    {
+      "term": "gesture recognition"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24046852",
@@ -63,15 +93,12 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Video-Guided Hand Gesture Dataset with Simultaneous sEMG and EEG from Consumer-Grade Dry-Electrode Wearables (61 Participants, Two Sites)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg",
     "emg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "157 MB (123 files)"
   ],
@@ -79,38 +106,8 @@
     ".bdf",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "A multimodal dataset of video-guided hand gesture recordings from 61 participants at two sites (Madrid and Puebla), with simultaneous surface electromyography (sEMG) and EEG from consumer-grade dry-electrode wearables. Participants performed Neutral, Ask, and Take gestures while EEG, 8-channel sEMG, accelerometry, and gyroscope signals were recorded. The data are converted to BIDS in BDF format with samplewise gesture labels as events.",
-  "methods_description": "EEG was recorded with an 8-channel Ultracortex Mark IV at 250 Hz in Madrid and a 4-channel Muse 2 at 256 Hz in Puebla. Eight-channel sEMG with 3-axis accelerometry and gyroscope was recorded with a Mindrove ARB.210901 at 500 Hz at both sites. Participants followed a video-guided protocol with Neutral, Ask, and Take gesture labels. Signals were stored as raw BDF without resampling.",
-  "keywords": [
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "Gestures",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005868"
-    },
-    {
-      "term": "sEMG"
-    },
-    {
-      "term": "dry electrodes"
-    },
-    {
-      "term": "wearable sensors"
-    },
-    {
-      "term": "gesture recognition"
-    }
-  ],
-  "source_hash": "5493718f18701ad8542d1b70b617a52dceed75debd9ec95b30cddc202b3b409a"
+  "source_hash": "a4e4c0915c3f43b0fd8a76b940ad98d83c219ecc1644487f88e10f0a84ad77df"
 }
